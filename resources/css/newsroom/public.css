@@ -1,0 +1,459 @@
+@import './tokens.css';
+
+/* HEADER */
+
+.nr-public-header {
+    background: white;
+}
+
+.nr-public-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 60px;
+    border-bottom: 1px solid var(--nr-border);
+}
+
+.nr-public-brand {
+    display: none;
+}
+
+.nr-brand-mark {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    background: #171717;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+.nr-brand-name {
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.nr-brand-name > span {
+    color: var(--nr-orange);
+}
+
+.nr-brand-name small {
+    display: block;
+    margin-top: 4px;
+    color: #777;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.nr-public-links,
+.nr-public-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nr-public-links a {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* FOOTER */
+
+.nr-public-footer {
+    margin-top: 60px;
+    padding: 45px 0;
+    background: #171717;
+    color: white;
+}
+
+.nr-footer-inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.nr-footer-inner strong {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.nr-footer-inner p {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.nr-footer-right {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: #aaa;
+    font-size: 12px;
+}
+
+.nr-footer-right a {
+    color: white;
+}
+
+@media (max-width: 650px) {
+    .nr-public-nav {
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+
+    .nr-footer-inner {
+        flex-direction: column;
+    }
+}
+
+/* ==========================================
+   MONOCLE STYLE — PUBLIC TOP NAVBAR
+   ========================================== */
+
+   .nr-public-header {
+    position: relative;
+    z-index: 50;
+    background: #ffffff;
+    border-bottom: 0;
+}
+
+.nr-public-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 46px;
+    border-bottom: 1px solid #bdbdbd;
+}
+
+.nr-nav-left,
+.nr-nav-right {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.nr-nav-menu {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.nr-nav-menu span:first-child {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.nr-nav-brand {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.nr-nav-search {
+    display: grid;
+    place-items: center;
+    width: 23px;
+    height: 23px;
+    font-size: 23px;
+}
+
+.nr-nav-login {
+    font-size: 10px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.nr-nav-subscribe {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 31px;
+    padding: 0 14px;
+    background: #f5c400;
+    color: #171717;
+    font-size: 10px;
+    font-weight: 900;
+    white-space: nowrap;
+}
+
+.nr-nav-subscribe:hover {
+    background: #e4b500;
+}
+
+.nr-nav-icon {
+    display: grid;
+    place-items: center;
+    width: 23px;
+    height: 23px;
+    font-size: 18px;
+}
+
+.nr-nav-left a:hover,
+.nr-nav-right a:not(.nr-nav-subscribe):hover {
+    color: #bd713e;
+}
+
+@media (max-width: 600px) {
+    .nr-public-nav {
+        gap: 10px;
+        min-height: 45px;
+    }
+
+    .nr-nav-left,
+    .nr-nav-right {
+        gap: 9px;
+    }
+
+    .nr-nav-brand {
+        font-size: 9px;
+    }
+
+    .nr-nav-menu span:last-child {
+        display: none;
+    }
+
+    .nr-nav-subscribe {
+        min-height: 29px;
+        padding: 0 8px;
+        font-size: 9px;
+    }
+
+    .nr-nav-icon {
+        display: none;
+    }
+}
+
+/* ==========================================
+   EDITORIAL SEARCH BAR
+   ========================================== */
+
+   .nr-search-form {
+    display: flex;
+    align-items: center;
+    width: 380px;
+    max-width: 100%;
+    height: 42px;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid #e1e5eb;
+    border-radius: 999px;
+    background: #ffffff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.nr-search-form:focus-within {
+    border-color: #24449b;
+    box-shadow: 0 0 0 3px rgba(36, 68, 155, 0.08);
+}
+
+.nr-search-input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #233e83;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nr-search-input::placeholder {
+    color: #294783;
+    opacity: 1;
+}
+
+.nr-search-input::-webkit-search-cancel-button {
+    cursor: pointer;
+}
+
+.nr-search-button {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 58px;
+    height: 100%;
+    padding: 0;
+    border: none;
+    border-radius: 999px;
+    background: #24449b;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.nr-search-button:hover {
+    background: #183578;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+    .nr-search-form {
+        width: 260px;
+    }
+}
+
+@media (max-width: 650px) {
+    .nr-public-nav {
+        flex-wrap: wrap;
+        padding: 10px 0;
+    }
+
+    .nr-search-form {
+        order: 3;
+        width: 100%;
+        height: 40px;
+    }
+
+    .nr-nav-right {
+        display: contents;
+    }
+
+    .nr-search-button {
+        width: 54px;
+    }
+}
+/* Ukuran logo kecil di navbar */
+.nr-nav-brand {
+    display: inline-flex !important;
+    align-items: center;
+    width: 40px !important;
+    height: 40px !important;
+    padding: 0 !important;
+    flex-shrink: 0;
+}
+
+.nr-nav-brand img.current-navbar-logo {
+    width: 35px !important;
+    height: 35px !important;
+    max-width: 35px !important;
+    max-height: 35px !important;
+    object-fit: contain;
+}
+
+/* FIX UKURAN PAGINATION PREVIOUS & NEXT */
+
+.tc-pagination nav svg,
+.comment-pagination nav svg {
+    width: 16px !important;
+    height: 16px !important;
+    max-width: 16px !important;
+    max-height: 16px !important;
+    display: inline-block !important;
+    flex-shrink: 0;
+}
+
+.tc-pagination nav a,
+.tc-pagination nav span,
+.comment-pagination nav a,
+.comment-pagination nav span {
+    font-size: 12px;
+}
+
+.tc-pagination nav a,
+.comment-pagination nav a {
+    text-decoration: none;
+}
+/* ==========================================
+   THE CURRENT - PAGINATION FINAL
+========================================== */
+
+.tc-pagination {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0 60px;
+}
+
+.tc-pagination nav {
+    width: 100%;
+    max-width: 650px;
+    font-size: 12px;
+}
+
+/* Hilangkan navigasi mobile yang duplikat */
+.tc-pagination nav > div:first-child {
+    display: none !important;
+}
+
+/* Tampilkan pagination desktop */
+.tc-pagination nav > div:nth-child(2) {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Pusatkan nomor halaman */
+.tc-pagination nav > div:nth-child(2) > div:last-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Tombol halaman */
+.tc-pagination nav a,
+.tc-pagination nav span[aria-current="page"] > span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid #e8e5df;
+    background: #fff;
+    color: #191919;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+/* Hover */
+.tc-pagination nav a:hover {
+    background: #191919;
+    border-color: #191919;
+    color: #fff;
+}
+
+/* Halaman aktif */
+.tc-pagination nav span[aria-current="page"] > span {
+    background: #191919;
+    border-color: #191919;
+    color: #c5a15b;
+    font-weight: 700;
+}
+
+/* Ukuran panah Previous / Next */
+.tc-pagination nav svg {
+    display: inline-block !important;
+    width: 15px !important;
+    height: 15px !important;
+    max-width: 15px !important;
+    max-height: 15px !important;
+    flex-shrink: 0;
+}
+
+/* Informasi jumlah artikel */
+.tc-pagination nav p {
+    margin: 0;
+    color: #888;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* Pagination komentar */
+.comment-pagination nav svg {
+    width: 15px !important;
+    height: 15px !important;
+    max-width: 15px !important;
+    max-height: 15px !important;
+}

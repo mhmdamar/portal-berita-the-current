@@ -1,0 +1,21 @@
+# File konfigurasi pribadi
+.env
+.env.backup
+.env.production
+
+# Folder dependency
+/vendor
+/node_modules
+
+# File hasil build
+/public/build
+/public/hot
+/public/storage
+
+# File log
+*.log
+
+# File database lokal
+/database/*.sqlite
+/database/*.sqlite-journal
+/database/portal_berita (4).sql
